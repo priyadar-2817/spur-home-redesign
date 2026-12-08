@@ -3,7 +3,7 @@
 A design exercise for [Spur](https://spurnow.com). I signed up for the 14-day trial and set it up the way a new brand would. Then I picked the screen most likely to confuse that brand, redesigned it, and built the redesign as a working frontend.
 
 - **Design (Figma):** https://www.figma.com/design/rqwvqbezbXnXM5RiSuKSQW
-- **Live prototype:** _added once GitHub Pages is on (see "Run it" below)_
+- **Live prototype:** https://priyadar-2817.github.io/spur-home-redesign/
 
 ## The screen: Home after skipping setup
 
